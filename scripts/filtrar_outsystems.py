@@ -12,7 +12,7 @@ RSS_URL = "https://files.diariodarepublica.pt/rss/serie2&parte=l-html.xml"
 KEYWORDS = ["OutSystems", "outsystems", "low-code", "out systems", "UiPath", "uipath", "ui path"]
 
 EMAIL_REMETENTE = "rodrigo.simao@fortrevo.com"
-EMAIL_DESTINATARIOS = ["simao2002rodrigo@gmail.com", "olga.duarte@fortrevo.com", "sales@fortrevo.com"]
+EMAIL_DESTINATARIOS = ["rodrigo.simao@fortrevo.com", "olga.duarte@fortrevo.com", "sales@fortrevo.com"]
 GMAIL_APP_PASSWORD = os.environ.get("GMAIL_APP_PASSWORD")
 
 def enviar_email(resultados):
